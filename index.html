@@ -87,17 +87,19 @@ main{height:100svh;cursor:pointer;user-select:none;-webkit-user-select:none}
 @keyframes lan{from{transform:translateY(60vh) rotate(24deg) scale(1.25)}}
 .tit.lento,.entra{animation:ent .45s .12s both}
 @keyframes ent{from{opacity:0;transform:translateY(18px)}}
-.toca{border:0;background:none;font:400 calc(var(--u)*6.2)/1 Bebas,sans-serif;color:var(--crema);letter-spacing:.03em;min-height:44px;padding:0 20px;animation:lat 1.5s ease-in-out infinite alternate}
-@keyframes lat{from{opacity:.55}}
+.toca{border:0;background:none;display:inline-flex;align-items:center;gap:12px;font:400 calc(var(--u)*7)/1 Bebas,sans-serif;color:var(--oro);letter-spacing:.03em;min-height:48px;padding:0 20px}
+.toca svg{height:calc(var(--u)*11);width:auto;overflow:visible;animation:toc 1.3s ease-in-out infinite}
+.toca .dedo{fill:var(--crema);stroke:#14100a;stroke-width:2}
+.toca .onda{fill:none;stroke:var(--oro);stroke-width:3;stroke-linecap:round;animation:ond 1.3s ease-in-out infinite}
+@keyframes toc{0%,100%{transform:translateY(5px)}50%{transform:translateY(-3px)}}
+@keyframes ond{0%,100%{opacity:1}50%{opacity:0}}
+#e0 .toca{font-size:calc(var(--u)*10);gap:16px}#e0 .toca svg{height:calc(var(--u)*17)}
 /* afiche */
-#e0{padding:calc(var(--u)*4.5) 0 0;gap:calc(var(--u)*1.6);justify-content:space-between}
-.pres{font:400 calc(var(--u)*6.2)/1 Bebas,sans-serif;letter-spacing:.03em}
-h1{transform:rotate(-4deg);color:var(--oro);font:400 1px/1 Anton,Impact,sans-serif;z-index:2!important;margin:calc(var(--u)*2) 0 calc(var(--u)*-2.5)}
-h1 .l1{font-size:calc(var(--u)*17.2);line-height:1.24}
-h1 .l2{font-size:calc(var(--u)*24);line-height:1.12;margin-top:calc(var(--u)*-2.2)}
+#e0{padding:62px 0 0;gap:calc(var(--u)*2);justify-content:space-between}
+h1{transform:rotate(-4deg);color:var(--oro);font:400 1px/1 Anton,Impact,sans-serif;z-index:2!important;margin:0 0 calc(var(--u)*-2)}
+h1 .l1{font-size:calc(var(--u)*18);line-height:1.24}
+h1 .l2{font-size:calc(var(--u)*28);line-height:1.12;margin-top:calc(var(--u)*-2.2)}
 h1 small{font-size:.5em;margin-right:.22em;vertical-align:.5em}
-.remate{font:400 calc(var(--u)*8.6)/1 Mano,cursive;color:var(--oro);rotate:-3deg;border-bottom:4px solid var(--rojo);border-radius:0 0 60% 8px/0 0 9px 4px;padding:0 6px 3px}
-#ver{min-height:max(48px,calc(var(--u)*13));font-size:calc(var(--u)*8);padding:0 calc(var(--u)*8)}
 .datos{width:100%;background:#08070a;border-top:4px solid var(--oro);padding:9px 14px 11px;font-size:19px;line-height:1.22}
 .datos b{display:block;white-space:nowrap;font:400 min(28px,calc(var(--w)*.065))/1.1 Bebas,sans-serif;color:var(--oro)}
 /* entrada */
@@ -136,25 +138,22 @@ h1 small{font-size:.5em;margin-right:.22em;vertical-align:.5em}
 </style>
 <main id="escena">
 <section class="esc" id="e0" tabindex="-1">
-  <img class="sola" src="ficha1.png" alt="" style="width:30%;left:-15%;top:-3%"><img class="sola" src="fichas.png" alt="" style="width:44%;left:-15%;bottom:76px"><img class="sola" src="dados.png" alt="" style="width:35%;right:-8%;bottom:84px">
-  <p class="pres">El cumpleañero presenta</p>
   <h1 class="som" aria-label="Cumpleaños de Jorge"><span class="gast l1" aria-hidden="true">CUMPLEAÑOS</span><span class="gast l2" aria-hidden="true"><small>DE</small>JORGE</span></h1>
-  <figure class="pola" style="--g:-2deg;width:calc(var(--u)*84)"><span class="cinta"></span><span class="marco"><img src="foto1.webp" width="1448" height="1086" alt="Jorge con los brazos en alto, celebrando en una mesa de casino"><button class="lupa" data-f="1" aria-label="Ver la foto a pantalla completa"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg></button></span><figcaption>Una nomás y me voy…</figcaption></figure>
-  <p class="remate">Nunca aclaró una qué.</p>
-  <button class="bot" id="ver">Ver las pruebas</button>
-  <div class="datos"><b>Domingo 27 de diciembre, 12 del mediodía</b>La Barra Secreta, José Carlos Mariátegui</div>
+  <figure class="pola" style="--g:-2deg;width:calc(var(--u)*84)"><span class="cinta"></span><span class="marco"><img src="foto1.webp" width="1448" height="1086" alt="Jorge con los brazos en alto, celebrando en una mesa de casino"></span><figcaption>Una nomás y me voy…</figcaption></figure>
+  <button class="toca"><svg viewBox="0 0 48 56" aria-hidden="true"><g class="onda"><path d="M9 17a12 12 0 1 1 22 0M4 21a18 18 0 1 1 32 0"/></g><path class="dedo" d="M16 15a4.500 4.500 0 0 1 9 0v14l13 3.500c4 1 6 4 5.500 8L42 50c-.5 3-2.500 4.500-5.500 4.500H22c-2.500 0-4-1-5.500-3L6 38c-3-4 2-8 5.500-5l4.500 4Z"/></svg>Toca para seguir</button>
+  <div class="datos"><b>Domingo 27 de diciembre, 12 del mediodía</b>La Barra Secreta</div>
 </section>
 <section class="esc" id="e1" tabindex="-1" data-flash hidden>
   <img class="sola" src="ficha2.png" alt="" style="width:34%;right:-13%;bottom:2%"><img class="sola" src="dados.png" alt="" style="width:36%;left:-9%;bottom:5%">
   <h2 class="tit som lento"><span class="gast">El cumpleañero dijo que iba a ser un almuerzo tranquilo</span></h2>
   <figure class="pola lanza" style="--g:2deg;width:calc(var(--u)*92)"><span class="cinta"></span><span class="marco"><img src="foto2.webp" width="1448" height="1086" alt="Jorge sentado adelante con polo gris y collares, junto a un grupo y plumas rosadas"><button class="lupa" data-f="2" aria-label="Ver la foto a pantalla completa"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg></button></span><figcaption>Apenas eran las doce. De qué día, ya no sabemos.</figcaption></figure>
-  <button class="toca">Toca para seguir</button>
+  <button class="toca"><svg viewBox="0 0 48 56" aria-hidden="true"><g class="onda"><path d="M9 17a12 12 0 1 1 22 0M4 21a18 18 0 1 1 32 0"/></g><path class="dedo" d="M16 15a4.500 4.500 0 0 1 9 0v14l13 3.500c4 1 6 4 5.500 8L42 50c-.5 3-2.500 4.500-5.500 4.500H22c-2.500 0-4-1-5.500-3L6 38c-3-4 2-8 5.500-5l4.500 4Z"/></svg>Toca para seguir</button>
 </section>
 <section class="esc" id="e2" tabindex="-1" data-flash hidden>
   <img class="sola" src="fichas.png" alt="" style="width:40%;left:-19%;bottom:1%">
   <h2 class="tit som lento"><span class="gast" id="testigo">Tenemos un testigo</span></h2>
   <figure class="pola lanza" style="--g:-1.6deg;width:calc(var(--u)*76)"><span class="cinta"></span><span class="marco"><img src="foto3.webp" width="1122" height="1402" alt="Jorge brindando abrazado con sus amigos y un mono"><button class="lupa" data-f="3" aria-label="Ver la foto a pantalla completa"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg></button></span><figcaption>El único que se acuerda de todo es el mono. Y pide plata por hablar.</figcaption></figure>
-  <button class="toca">Toca para seguir</button>
+  <button class="toca"><svg viewBox="0 0 48 56" aria-hidden="true"><g class="onda"><path d="M9 17a12 12 0 1 1 22 0M4 21a18 18 0 1 1 32 0"/></g><path class="dedo" d="M16 15a4.500 4.500 0 0 1 9 0v14l13 3.500c4 1 6 4 5.500 8L42 50c-.5 3-2.500 4.500-5.500 4.500H22c-2.500 0-4-1-5.500-3L6 38c-3-4 2-8 5.500-5l4.500 4Z"/></svg>Toca para seguir</button>
 </section>
 <section class="esc" id="e3" tabindex="-1" hidden>
   <div class="ticket lanza">
@@ -166,7 +165,7 @@ h1 small{font-size:.5em;margin-right:.22em;vertical-align:.5em}
     </div></div>
     <div class="talon"><span class="barras" aria-hidden="true"></span><span><span class="mano" id="aquien">La salida corre por tu cuenta.</span>Si llegas solo, no garantizamos que te vayas solo.</span></div>
   </div>
-  <button class="toca">Toca para seguir</button>
+  <button class="toca"><svg viewBox="0 0 48 56" aria-hidden="true"><g class="onda"><path d="M9 17a12 12 0 1 1 22 0M4 21a18 18 0 1 1 32 0"/></g><path class="dedo" d="M16 15a4.500 4.500 0 0 1 9 0v14l13 3.500c4 1 6 4 5.500 8L42 50c-.5 3-2.500 4.500-5.500 4.500H22c-2.500 0-4-1-5.500-3L6 38c-3-4 2-8 5.500-5l4.500 4Z"/></svg>Toca para seguir</button>
 </section>
 <section class="esc" id="e4" tabindex="-1" hidden>
   <img class="sola" src="ficha2.png" alt="" style="width:36%;left:-15%;top:16%"><img class="sola" src="ficha1.png" alt="" style="width:34%;right:-13%;top:36%">
@@ -183,7 +182,7 @@ h1 small{font-size:.5em;margin-right:.22em;vertical-align:.5em}
   </svg>
   <h2 class="tit som lento"><span class="gast">La torta ya está. ¿Quién se apunta a soplarle la vela?</span></h2>
   <p class="vela entra">Está parada desde temprano. No prometemos que aguante toda la tarde.</p>
-  <button class="toca">Toca para seguir</button>
+  <button class="toca"><svg viewBox="0 0 48 56" aria-hidden="true"><g class="onda"><path d="M9 17a12 12 0 1 1 22 0M4 21a18 18 0 1 1 32 0"/></g><path class="dedo" d="M16 15a4.500 4.500 0 0 1 9 0v14l13 3.500c4 1 6 4 5.500 8L42 50c-.5 3-2.500 4.500-5.500 4.500H22c-2.500 0-4-1-5.500-3L6 38c-3-4 2-8 5.500-5l4.500 4Z"/></svg>Toca para seguir</button>
 </section>
 <section class="esc" id="e5" tabindex="-1" hidden>
   <img class="sola" src="dados.png" alt="" style="width:38%;right:-9%;bottom:1%"><img class="sola" src="fichas.png" alt="" style="width:42%;left:-17%;bottom:0">
@@ -203,7 +202,7 @@ h1 small{font-size:.5em;margin-right:.22em;vertical-align:.5em}
 </style>
 <dialog id="lleno" aria-label="Foto a pantalla completa"><img id="grande" src="foto1.webp" alt=""><button class="bot" id="cerrar">Cerrar</button></dialog>
 <div id="flash"></div>
-<audio id="cancion" src="cancion.mp3" loop preload="none"></audio>
+<audio id="cancion" src="noche.mp3" loop preload="none"></audio>
 
 <script>
 /* ===== EDITA AQUÍ ===== */
