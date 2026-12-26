@@ -3,227 +3,297 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Estás invitado: 27 de diciembre</title>
-<meta name="claude:search" content="Invitación web de cumpleaños para adulto. Se abre un sobre azul, suena música y aparecen la foto del festejado, globos metálicos, fecha, lugar, mapa y una cuenta atrás.">
-<meta name="description" content="Domingo 27 de diciembre, 12 del mediodía, en La Barra Secreta. Toca para abrir tu invitación.">
-<meta property="og:title" content="¡Tienes una invitación!">
-<meta property="og:description" content="Domingo 27 de diciembre, 12 del mediodía, en La Barra Secreta.">
+<title>¿Qué pasó ayer? · Domingo 27 de diciembre</title>
+<meta name="description" content="El cumpleañero dijo que iba a ser un almuerzo tranquilo. Domingo 27 de diciembre, 12 del mediodía, La Barra Secreta.">
+<meta property="og:title" content="¿Qué pasó ayer?">
+<meta property="og:description" content="El cumpleañero dijo que iba a ser un almuerzo tranquilo. Domingo 27, 12 del mediodía, La Barra Secreta.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://ljordanm.github.io/invitacion-27-diciembre/portada.jpg">
-<meta name="theme-color" content="#1a35e0">
-<link rel="icon" href="estrella-azul.png">
+<meta property="og:url" content="https://ljordanm.github.io/invitacion-27-diciembre/">
+<meta property="og:image" content="https://ljordanm.github.io/invitacion-27-diciembre/afiche.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2b1c">
+<link rel="icon" href="ficha1.png">
 <style>
+@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2);font-display:swap}
 @font-face{font-family:Bebas;src:url(fonts/bebas-neue-latin-400-normal.woff2);font-display:swap}
-@font-face{font-family:Pop;font-weight:500;src:url(fonts/poppins-latin-500-normal.woff2);font-display:swap}
-@font-face{font-family:Pop;font-weight:700;src:url(fonts/poppins-latin-700-normal.woff2);font-display:swap}
-@font-face{font-family:Pop;font-weight:800;font-style:italic;src:url(fonts/poppins-latin-800-italic.woff2);font-display:swap}
-@font-face{font-family:Inst;font-style:italic;src:url(fonts/instrument-serif-latin-400-italic.woff2);font-display:swap}
-:root{color-scheme:light;--azul:#1a35e0;--noche:#0c1c4d;--w:min(100vw,480px)}
-*{box-sizing:border-box;margin:0}
-body{background:var(--azul);color:var(--noche);font:500 17px/1.5 Pop,sans-serif;overflow-x:hidden}
-body.cerrado{overflow:hidden;height:100vh;height:100dvh}
+@font-face{font-family:Mano;src:url(fonts/caveat-brush-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Barlow;font-weight:500;src:url(fonts/barlow-condensed-latin-500-normal.woff2);font-display:swap}
+@font-face{font-family:Barlow;font-weight:700;src:url(fonts/barlow-condensed-latin-700-normal.woff2);font-display:swap}
+:root{color-scheme:dark;--oro:#ffc81f;--crema:#f6ecd2;--rojo:#c4141c;--tinta:#14100a;--w:min(100vw,520px)}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:#0d3e28 url(pano.jpg);color:var(--crema);font:500 20px/1.35 Barlow,"Arial Narrow",sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(120% 75% at 50% 32%,#0000 30%,#000a 100%)}
 button,a{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
-:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 7px var(--noche)}
-.fondo{position:fixed;inset:0;z-index:-1;background:url(papel.jpg) top/cover,radial-gradient(90% 45% at 75% 22%,#f0d3c4,transparent 70%),radial-gradient(80% 40% at 20% 75%,#cdbcff,transparent 75%),linear-gradient(#1a35e0,#8e8df5 45%,#a79bff 60%,#1a35e0);background-blend-mode:multiply}
-.garabato{fill:none;stroke:var(--azul);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;filter:url(#crayon)}
-@keyframes flota{50%{transform:translateY(-12px) rotate(4deg)}}
-@keyframes cae{from{transform:translateY(-15vh) rotate(0)}to{transform:translateY(115vh) rotate(500deg)}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+[hidden]{display:none!important}
+main{width:var(--w);margin:auto;position:relative}
+section{position:relative}
+.sola{position:absolute;pointer-events:none}
+.gast{display:block;-webkit-mask:url(desgaste.png) center/600px;mask:url(desgaste.png) center/600px}
+.som{filter:drop-shadow(5px 6px 0 #000) drop-shadow(0 12px 14px #000b)}
+.tit{font:400 46px/1.08 Anton,Impact,sans-serif;color:var(--oro);text-transform:uppercase}
+.tit.som{filter:drop-shadow(3px 4px 0 #000) drop-shadow(0 8px 10px #0009)}
+.mano{font-family:Mano,cursive}
+.bot{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:8px 30px;border:0;background:var(--oro);color:var(--tinta);font:400 29px/1 Bebas,sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:5px 6px 0 #000;transition:transform .12s,box-shadow .12s}
+.bot:active{transform:translate(4px,5px);box-shadow:1px 1px 0 #000}
+.pola{background:#f7f3e8;box-shadow:0 14px 22px #000a,0 2px 3px #0008;position:relative}
+.cinta{position:absolute;width:104px;height:30px;background:#e8d79bcc;box-shadow:0 1px 3px #0005;clip-path:polygon(0 0,3% 12%,0 26%,3% 40%,0 55%,3% 70%,0 85%,2% 100%,98% 100%,100% 86%,97% 70%,100% 55%,97% 40%,100% 25%,97% 12%,100% 0);z-index:2}
+.carta{position:absolute;background:#fbf8ef;border-radius:8px;box-shadow:0 8px 14px #0009,0 0 0 1px #0002;color:#15110c;font:400 34px/.9 Bebas,sans-serif}
+.carta.r{color:var(--rojo)}.carta svg{fill:currentColor}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body class="cerrado">
-<div class="fondo"></div>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crayon" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7"/></filter></svg>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="pica" viewBox="0 0 100 100"><path d="M50 4C62 26 94 40 94 63 94 85 68 88 56 74 57 84 61 91 68 96H32C39 91 43 84 44 74 32 88 6 85 6 63 6 40 38 26 50 4Z"/></symbol>
+<symbol id="cora" viewBox="0 0 100 100"><path d="M50 95C40 76 5 60 5 32 5 8 38 2 50 28 62 2 95 8 95 32 95 60 60 76 50 95Z"/></symbol>
+<symbol id="diam" viewBox="0 0 100 100"><path d="M50 3 87 50 50 97 13 50Z"/></symbol>
+<symbol id="treb" viewBox="0 0 100 100"><path d="M50 4A21 21 0 0 1 66 39 21 21 0 1 1 56 69Q58 87 68 96H32Q42 87 44 69A21 21 0 1 1 34 39 21 21 0 0 1 50 4Z"/></symbol>
+</svg>
 
-<!-- ========== 1. SOBRE ========== -->
+<!-- ===== BARRA: hora, lugar y música siempre a la vista ===== -->
 <style>
-#sobre{position:fixed;inset:0;z-index:10;display:grid;place-content:center;justify-items:center;border:0;padding:0;width:100%;cursor:pointer;text-align:center;overflow:hidden;background:url(papel.jpg) top/cover,radial-gradient(90% 45% at 75% 18%,#f3d8ca,transparent 70%),radial-gradient(80% 40% at 15% 80%,#d3c4ff,transparent 75%),linear-gradient(#2440ee,#9a9bf8 42%,#b5abff 62%,#2440ee);background-blend-mode:multiply;transition:opacity .7s 1.75s,transform .8s 1.7s,visibility 0s 2.5s}
-#sobre .arco{width:min(86vw,400px);display:block;overflow:visible}
-#sobre .arco text{font:italic 800 33px Pop,sans-serif;fill:#0a0f26;text-anchor:middle}
-.env{position:relative;width:min(80vw,360px);aspect-ratio:1.38;margin-top:min(7vh,58px);perspective:900px;filter:drop-shadow(0 18px 22px #0c1c4d66)}
-.env>*{position:absolute}
-.dorso{inset:0;background:#091540;border-radius:6px}
-.carta{left:9%;right:9%;top:24%;height:72%;background:url(papel.jpg) center/cover;border-radius:4px;display:grid;place-content:start center;justify-items:center;padding-top:5%;z-index:1;transition:transform .9s .55s cubic-bezier(.3,1.3,.5,1);color:var(--azul)}
-.carta b{font:400 clamp(64px,21vw,96px)/.9 Bebas,sans-serif}.carta span{font:400 24px/1 Bebas,sans-serif;color:var(--noche)}
-.frente{z-index:2;inset:0;width:100%;height:100%}
-.solapa{inset:0 0 auto;height:62%;transform-origin:top;transition:transform .7s,z-index 0s .35s;z-index:3}
-.solapa svg{width:100%;height:100%;display:block;overflow:visible}
-.sello{width:31%;left:34.5%;top:39%;z-index:4;transition:transform .45s,opacity .45s}
-#sobre .g{position:absolute;filter:drop-shadow(0 10px 10px #0c1c4d55);animation:flota 5s ease-in-out infinite}
-.toca{margin-top:30px;font:700 18px Pop,sans-serif;color:#fff;background:var(--noche);padding:11px 24px;border-radius:99px}
-#para{font:italic 400 32px/1.1 Inst,serif;color:#0a0f26;margin-top:18px}#para:empty{display:none}
-.abierto .solapa{transform:rotateX(178deg);z-index:0}
-.abierto .sello{transform:scale(1.7) rotate(40deg);opacity:0}
-.abierto .carta{transform:translateY(-94%)}
-.abierto .toca,.abierto #para{opacity:0}
-#sobre.abierto{opacity:0;transform:scale(1.25);visibility:hidden;pointer-events:none}
+#barra{position:fixed;z-index:20;top:0;left:50%;width:var(--w);transform:translate(-50%,-110%);height:60px;padding:0 72px 0 14px;display:flex;align-items:center;gap:12px;background:#08070a;border-bottom:3px solid var(--oro);transition:transform .3s;color:var(--crema);text-decoration:none;font-size:17px;line-height:1.12}
+#barra b{font:400 40px/1 Bebas,sans-serif;color:var(--oro);padding-top:4px}
+#barra strong{display:block}
+.baja #barra{transform:translate(-50%,0)}
+#musica{position:fixed;z-index:21;top:5px;left:calc(50% + var(--w)/2 - 62px);width:52px;height:52px;border:0;padding:0;border-radius:50%;background:url(ficha1.png) center/146%}
+#musica i{position:absolute;inset:13px;border-radius:50%;background:#fff8e6;display:grid;place-items:center}
+#musica svg{width:15px;fill:#14100a}#musica .pa,.suena #musica .pl{display:none}.suena #musica .pa{display:block}
 </style>
-<button id="sobre" aria-label="Toca el sobre para abrir la invitación">
-  <img class="g" src="estrella1.png" alt="" style="width:min(32vw,150px);left:-4%;top:5%">
-  <img class="g" src="estrella-azul.png" alt="" style="width:min(27vw,125px);right:-1%;top:11%;animation-delay:-2s">
-  <img class="g" src="estrella2.png" alt="" style="width:min(36vw,170px);right:-7%;bottom:5%;animation-delay:-3.4s">
-  <svg class="g garabato" viewBox="0 0 120 120" style="width:84px;left:7%;bottom:9%;filter:url(#crayon)"><path d="M22 104 60 12 98 106 10 46 112 44Z"/></svg>
-  <svg class="arco" viewBox="0 0 400 104" aria-hidden="true"><path id="c1" d="M20 78Q200-6 380 78" fill="none"/><path id="c2" d="M40 118Q200 42 360 118" fill="none"/><text><textPath href="#c1" startOffset="50%">Ya no es secreto:</textPath></text><text><textPath href="#c2" startOffset="50%">hay fiesta</textPath></text></svg>
-  <div class="env">
-    <div class="dorso"></div>
-    <div class="carta"><b>27</b><span>diciembre</span></div>
-    <svg class="frente" viewBox="0 0 138 100" preserveAspectRatio="none"><path d="M0 4 69 60 138 4V97a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3Z" fill="#1730c9"/><path d="M0 99 58 47Q69 40 80 47L138 99 135 100H3Z" fill="#2441ea"/><path d="M0 99 58 47Q69 40 80 47L138 99" fill="none" stroke="#0c1c4d" stroke-opacity=".45" stroke-width=".6"/></svg>
-    <div class="solapa"><svg viewBox="0 0 138 62" preserveAspectRatio="none"><path d="M2 0H136Q139 1 136 4L76 58Q69 64 62 58L2 4Q-1 1 2 0Z" fill="#10226f"/><path d="M8 3 64 53Q69 57 74 53L130 3" fill="none" stroke="#c9d2ea" stroke-width=".7" stroke-dasharray="2.4 1.8"/></svg></div>
-    <img class="sello" src="estrella1.png" alt="">
-  </div>
-  <span id="para"></span>
-  <span class="toca">Toca el sobre para abrirlo</span>
-</button>
+<a id="barra" href="#entrada"><b>27</b><span><strong>Domingo, 12 del mediodía</strong>La Barra Secreta</span></a>
+<button id="musica" aria-label="Poner música"><i><svg class="pl" viewBox="0 0 20 20"><path d="M5 1v18l14-9z"/></svg><svg class="pa" viewBox="0 0 20 20"><path d="M3 2h5v16H3zM12 2h5v16h-5z"/></svg></i></button>
 
-<!-- ========== 2. PORTADA ========== -->
-<style>
-main{width:var(--w);margin:auto;background:url(papel.jpg) top/100% auto repeat-y;overflow:hidden;position:relative;box-shadow:0 0 60px #0c1c4d66}
-.hero{position:relative;height:calc(var(--w)*1.66)}
-.hero>*{position:absolute}
-.num{left:0;right:0;top:calc(var(--w)*.05);text-align:center;font:400 calc(var(--w)*1.14)/.86 Bebas,sans-serif;color:#b4b8c2;letter-spacing:-.01em}
-.es{fill:var(--noche)}
-.foto{right:0;top:calc(var(--w)*.38);width:120%;border:0;background:none;padding:0;cursor:pointer;display:block}
-.foto img{width:100%;display:block;-webkit-mask:linear-gradient(#000 78%,transparent 99%);mask:linear-gradient(#000 78%,transparent 99%)}
-.foto svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-#lentes{transition:transform .8s 2.5s cubic-bezier(.3,1.5,.6,1),opacity .3s 2.5s}
-.cerrado #lentes{transform:translateY(-560px) rotate(-14deg);opacity:0}
-.sin #lentes{transform:translateY(-560px) rotate(-14deg);opacity:0;transition-delay:0s}
-.listo #lentes{transition-delay:0s}
-.gl{filter:drop-shadow(0 6px 6px #0008)}
-.gl2{filter:drop-shadow(0 8px 8px #0005);animation:flota 6s ease-in-out infinite}
-</style>
 <main>
-<section class="hero">
-  <svg viewBox="0 0 100 166" style="inset:0;width:100%;height:100%" aria-hidden="true"><defs><path id="e" d="M0-10 2.6-3.4 9.5-3.1 4.1 1.2 5.9 8.1 0 4.2-5.9 8.1-4.1 1.2-9.5-3.1-2.6-3.4Z"/></defs><g class="es"><use href="#e" transform="translate(5 21) rotate(12) scale(1.75)"/><use href="#e" transform="translate(82 5) rotate(-14) scale(1.9)"/><use href="#e" transform="translate(7 73) rotate(-8) scale(1.2)"/><use href="#e" transform="translate(96 66) rotate(14) scale(1.15)"/></g></svg>
-  <div class="num" aria-hidden="true">27</div>
-  <img class="gl2" src="estrella1.png" alt="" style="width:27%;left:4%;top:1%">
-  <img class="gl2" src="estrella2.png" alt="" style="width:27%;right:-1%;top:13%;animation-delay:-3s">
-  <button class="foto" id="foto" aria-label="Poner o quitar los lentes al festejado">
-    <img src="foto.png" alt="El festejado sonriendo, en blanco y negro">
-    <svg viewBox="0 0 1102 832" aria-hidden="true">
-      <defs><linearGradient id="ar" x1="0" x2="1"><stop offset="0" stop-color="#16d0c4"/><stop offset=".25" stop-color="#2b48ff"/><stop offset=".5" stop-color="#c7d0e6"/><stop offset=".75" stop-color="#7a3cf0"/><stop offset="1" stop-color="#ff5a7a"/></linearGradient><linearGradient id="lu" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#4a5068"/><stop offset=".4" stop-color="#12141f"/><stop offset="1" stop-color="#050609"/></linearGradient></defs>
-      <g class="garabato" style="stroke-width:26">
-        <path d="M668-215 520 150 C600 96 730 80 822 118 L684-215" stroke-width="22"/>
-        <path d="M676-190 640-90 716-110 612-20 748-40 584 50 778 24 552 122 800 92" stroke-width="30"/>
-        <path d="M516 158C610 104 740 86 828 124" stroke-width="34"/>
-        <path d="M676-212c-52 8-66-46-26-58-22-46 42-70 60-34 40-26 78 22 42 46 24 44-34 70-76 46Z" stroke-width="11"/>
-      </g>
-      <g id="lentes"><g transform="rotate(-4 640 300)">
-        <path d="M494 282 476 272M806 282 834 268" stroke="#1b2350" stroke-width="20" stroke-linecap="round"/>
-        <path fill-rule="evenodd" d="M478 258Q556 236 628 262 650 272 672 262 746 236 826 258 838 262 834 284 824 372 744 374 684 374 664 306 650 292 638 306 616 374 556 374 478 372 470 284 466 262 478 258Z" fill="url(#ar)"/>
-        <path d="M490 272Q556 254 618 276 626 280 624 292 606 358 556 359 494 358 484 288 482 275 490 272ZM814 272Q746 254 684 276 676 280 678 292 696 358 744 359 808 358 820 288 822 275 814 272Z" fill="url(#lu)"/>
-        <path d="M520 284 562 276 536 326ZM690 288 738 276 706 330Z" fill="#fff" opacity=".28"/>
-      </g></g>
-    </svg>
-  </button>
-  <h1 style="left:0;right:0;bottom:3.5%;height:36%"><span style="position:absolute;clip-path:inset(50%)">Feliz cumple</span>
-    <img class="gl" src="feliz.png" alt="" style="position:absolute;width:66%;left:17%;top:2%"><img class="gl" src="cumple.png" alt="" style="position:absolute;width:92%;left:4%;top:50%"></h1>
-</section>
-
-<!-- ========== 3. MENSAJE Y MÚSICA ========== -->
+<!-- ===== 1. AFICHE ===== -->
 <style>
-.msj{text-align:center;padding:34px 26px 40px;position:relative}
-.msj h2{text-wrap:balance;font:400 italic 46px/1.02 Inst,serif;color:#0a0f26}
-.msj h2 b{display:block;font:italic 800 38px/1.1 Pop,sans-serif;color:var(--azul)}
-.msj p{margin:16px auto 24px;max-width:21em;font-size:18px}
-#musica{display:inline-flex;align-items:center;gap:14px;border:0;border-radius:99px;background:var(--noche);color:#fff;padding:9px 24px 9px 9px;cursor:pointer;font-weight:700}
-#musica i{width:46px;height:46px;border-radius:50%;background:var(--azul);display:grid;place-items:center}
-#musica svg{width:20px;fill:#fff}#musica .pa,.suena #musica .pl{display:none}.suena #musica .pa{display:block}
+#afiche{--u:min(calc(var(--w)/100),.585svh);min-height:100svh;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;padding:calc(var(--u)*5) 0 0}
+.pres{font:400 calc(var(--u)*6.4)/1 Bebas,sans-serif;letter-spacing:.03em}
+h1{margin-top:calc(var(--u)*6.5);transform:rotate(-4deg);color:var(--oro);font:400 1px/1 Anton,Impact,sans-serif;z-index:2}
+h1 .l1{font-size:calc(var(--u)*22.6);line-height:1.18}
+h1 .l2{font-size:calc(var(--u)*36.5);line-height:1.02;margin-top:calc(var(--u)*-1.2)}
+.frase{font:400 calc(var(--u)*6.3)/1.1 Mano,cursive;margin-top:calc(var(--u)*4.5);width:calc(var(--u)*80);transform:rotate(-1.5deg);z-index:2}
+.mesa{position:relative;flex:1;min-height:calc(var(--u)*50);width:calc(var(--u)*100);margin-top:calc(var(--u)*3)}
+.dorso{position:absolute;width:calc(var(--u)*36);height:calc(var(--u)*41);left:calc(var(--u)*32);top:calc(var(--u)*4);background:linear-gradient(150deg,#2a2927,#141312);border:calc(var(--u)*1.6) solid #f3eedf;box-shadow:0 10px 18px #000a}
+.dorso p{font:400 calc(var(--u)*5.4)/1.08 Mano,cursive;color:#f6ecd2;padding:calc(var(--u)*7) calc(var(--u)*2) 0}
+#ver{position:absolute;left:50%;top:calc(var(--u)*33);translate:-50% 0;white-space:nowrap;z-index:5;min-height:max(52px,calc(var(--u)*15));font-size:calc(var(--u)*8.4);padding:0 calc(var(--u)*7)}
+.datos{width:100%;background:#08070a;border-top:4px solid var(--oro);padding:11px 14px 13px;font-size:19px;line-height:1.22;z-index:6}
+.datos b{display:block;white-space:nowrap;font:400 min(28px,calc(var(--w)*.065))/1.1 Bebas,sans-serif;color:var(--oro)}
+.fieltro{position:absolute;inset:auto 0 0;width:100%;opacity:.55}
 </style>
-<section class="msj">
-  <h2><span id="hola">Estás en la lista</span><b id="lema">¡Vamos a celebrar!</b></h2>
-  <p id="texto">El festejado ya está listo. Solo faltas tú para brindar, comer rico y bailar.</p>
-  <button id="musica"><i><svg class="pl" viewBox="0 0 20 20"><path d="M5 2v16l13-8z"/></svg><svg class="pa" viewBox="0 0 20 20"><path d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg></i><span id="mtxt">Poner música</span></button>
-</section>
-
-<!-- ========== 4. FECHA Y LUGAR ========== -->
-<style>
-.fecha{display:flex;justify-content:center;align-items:center;gap:16px;font-family:Bebas,sans-serif;color:var(--noche);padding:0 16px}
-.fecha b{font:400 150px/.8 Bebas,sans-serif;padding-top:14px;color:var(--azul)}
-.fecha div{border-left:5px solid var(--noche);padding:6px 0 0 16px;font-size:41px;line-height:1.02}
-.lugar{text-align:center;padding:42px 24px 56px}
-.lugar h2{font:italic 800 34px/1.1 Pop,sans-serif;color:#0a0f26}
-.lugar p{margin:8px 0 22px;font-size:18px}
-.bot{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:99px;background:var(--azul);color:#fff;font-weight:700;text-decoration:none}
-.bot svg{width:20px;fill:#fff}
-.dib{position:absolute;pointer-events:none}
-</style>
-<section style="position:relative">
-  <div class="fecha"><b>27</b><div>Domingo<br>Diciembre<br>12 mediodía</div></div>
-  <div class="lugar">
-    <h2>La Barra Secreta</h2>
-    <p>José Carlos Mariátegui</p>
-    <a class="bot" id="mapa" target="_blank" rel="noopener"><svg viewBox="0 0 20 24"><path d="M10 0a10 10 0 0 0-10 10c0 7 10 14 10 14s10-7 10-14A10 10 0 0 0 10 0Zm0 14a4 4 0 1 1 0-8 4 4 0 0 1 0 8Z"/></svg>Ver en el mapa</a>
+<section id="afiche">
+  <p class="pres">El cumpleañero presenta</p>
+  <h1 class="som" aria-label="¿Qué pasó ayer?"><span class="gast l1" aria-hidden="true">¿QUÉ PASÓ</span><span class="gast l2" aria-hidden="true">AYER?</span></h1>
+  <p class="frase">El cumpleañero dijo que iba a ser un almuerzo tranquilo</p>
+  <div class="mesa">
+    <svg class="sola" viewBox="0 0 400 220" style="inset:0;width:100%;overflow:visible;opacity:.6" aria-hidden="true"><path d="M-30 12Q200 106 430 12M-30 48Q200 142 430 48" fill="none" stroke="#e9c95a" stroke-width="1.6"/></svg>
+    <div class="carta" style="width:22%;aspect-ratio:.7;left:11%;top:15%;rotate:-19deg;padding:6px"><span style="float:left">A</span><svg style="position:absolute;inset:26%;width:48%"><use href="#pica"/></svg></div>
+    <div class="carta r" style="width:22%;aspect-ratio:.7;left:68%;top:3%;rotate:16deg;padding:6px"><span style="float:left">K</span><svg style="position:absolute;inset:26%;width:48%"><use href="#cora"/></svg></div>
+    <div class="dorso" style="rotate:9deg;translate:9% 1%"></div><div class="dorso" style="rotate:-8deg;translate:-8% 2%"></div>
+    <div class="dorso" style="rotate:2deg"><span class="cinta" style="left:20%;top:-20px;rotate:-4deg;width:60%"></span><p id="reverso">No abrir delante de la familia</p></div>
+    <img class="sola" src="fichas.png" alt="" style="width:46%;left:-11%;top:calc(var(--u)*24)">
+    <img class="sola" src="dados.png" alt="" style="width:37%;right:-6%;top:calc(var(--u)*27)">
+    <button class="bot" id="ver">Ver las pruebas</button>
   </div>
-  <svg class="dib garabato" viewBox="0 0 120 130" style="width:74px;left:10px;bottom:52px;stroke-width:4"><path d="M28 34 34 118Q60 128 82 118L90 34Q58 46 28 34ZM28 34Q24 14 42 18 48 4 62 14 78 4 84 18 98 20 90 34M89 50Q114 46 112 72 110 96 85 94M46 54 49 104M62 56V106M76 54 73 104"/></svg>
-  <svg class="dib garabato" viewBox="0 0 120 130" style="width:80px;right:8px;bottom:50px;stroke-width:4"><path d="M12 76Q60 92 108 74L110 114Q60 130 14 116ZM26 78 24 50Q60 60 96 48L96 76M26 62Q34 74 42 62 50 74 60 62 70 74 78 60 88 70 95 58M42 52 41 28M60 54 60 26M78 52 79 28M41 20Q36 12 42 6 47 14 41 20M60 18Q55 10 61 4 66 12 60 18M79 20Q74 12 80 6 85 14 79 20"/></svg>
+  <div class="datos"><b>Domingo 27 de diciembre, 12 del mediodía</b>La Barra Secreta, José Carlos Mariátegui</div>
 </section>
 
-<!-- ========== 5. CUENTA ATRÁS ========== -->
+<!-- ===== 2. LAS PRUEBAS ===== -->
 <style>
-.cuenta{position:relative;background:var(--azul);color:#fff;text-align:center;padding:64px 14px 60px;margin-top:20px}
-.rasga{position:absolute;left:0;width:100%;height:26px;top:-25px;fill:var(--azul)}
-.cuenta h2{font:400 italic 44px/1 Inst,serif;margin-bottom:22px}
-#reloj{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-#reloj div{background:var(--noche);border-radius:12px;padding:16px 0 10px}
-#reloj b{display:block;font:400 clamp(54px,calc(var(--w)*.17),82px)/.9 Bebas,sans-serif;font-variant-numeric:tabular-nums}
-#reloj span{font-size:14px}
-.fin{padding-top:44px}
-.fin p{font:italic 800 25px/1.2 Pop,sans-serif;margin-bottom:22px}
-.fin .bot{background:#fff;color:var(--noche)}
-[hidden]{display:none!important}
-.conf{position:fixed;top:0;z-index:20;pointer-events:none;animation:cae linear forwards}
+#pruebas{scroll-margin-top:-70px;padding:80px 0 30px;overflow:hidden}
+#pruebas .cab{padding:0 24px;margin-bottom:8px}
+.cab .tit{font-size:39px}.cab p{margin-top:10px;max-width:27em}
+#pista{display:flex;align-items:center;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 7% 28px;scrollbar-width:none;overscroll-behavior-x:contain}
+#pista::-webkit-scrollbar{display:none}
+.prueba{flex:0 0 100%;scroll-snap-align:center;padding:0 5px}
+.prueba .pola{padding:12px 12px 20px;rotate:var(--g)}
+.prueba.alta .pola{width:84%;margin:auto}
+.prueba button{display:block;width:100%;padding:0;border:0;background:#111;position:relative}
+.prueba img{display:block;width:100%;height:auto}
+.prueba figcaption{font:400 27px/1.12 Mano,cursive;color:#1b1a2e;text-align:center;padding:16px 4px 0}
+.prueba .cinta{left:calc(50% - 52px);top:-16px;rotate:calc(var(--g)*-2)}
+.lupa{position:absolute;right:8px;bottom:8px;width:44px;height:44px;border-radius:50%;background:#000a;display:grid;place-items:center}
+.lupa svg{width:22px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round}
+.mando{display:flex;justify-content:center;align-items:center;gap:22px}
+.mando button{width:56px;height:56px;border:0;background:var(--oro);box-shadow:4px 4px 0 #000;display:grid;place-items:center}
+.mando button:disabled{background:#6d6748}
+.mando svg{width:24px;stroke:#14100a;stroke-width:4;fill:none}
+.mando output{font:400 27px/1 Bebas,sans-serif;min-width:5em;text-align:center}
+.nota{font:400 25px/1.15 Mano,cursive;text-align:center;padding:26px 30px 0;color:var(--oro)}
+#flash{position:fixed;inset:0;z-index:50;background:#fff;pointer-events:none;opacity:0}
+.foto #flash{animation:fl 1s ease-out}
+@keyframes fl{0%,12%{opacity:1}24%{opacity:.2}32%{opacity:.95}100%{opacity:0}}
+.foto .prueba img{animation:rev 2.6s ease-out}
+@keyframes rev{0%{filter:brightness(.12) sepia(1)}100%{filter:none}}
 </style>
-<section class="cuenta">
-  <svg class="rasga" viewBox="0 0 400 26" preserveAspectRatio="none"><path d="M0 26V12L14 15 25 9 41 13 58 6 70 11 92 8 104 14 121 10 139 16 150 9 171 12 186 5 203 10 214 7 236 13 252 8 268 15 283 9 300 12 316 4 333 11 348 8 362 14 380 7 400 12V26Z"/></svg>
-  <h2 id="falta">Falta muy poco…</h2>
-  <div id="reloj" role="timer" aria-label="Cuenta atrás"><div><b id="d">00</b><span>días</span></div><div><b id="h">00</b><span>horas</span></div><div><b id="m">00</b><span>minutos</span></div><div><b id="s">00</b><span>segundos</span></div></div>
-  <div class="fin"><p>¡Nos encantará contar contigo!</p><a class="bot" id="wsp" target="_blank" rel="noopener" hidden>Confirmar por WhatsApp</a></div>
+<section id="pruebas" hidden tabindex="-1" style="outline:0">
+  <div class="cab"><h2 class="tit som"><span class="gast">La cámara apareció al día siguiente</span></h2>
+  <p>Estaba debajo de la mesa, todavía caliente y con tres fotos que nadie recuerda haberse tomado.</p></div>
+  <div id="pista" tabindex="0" role="group" aria-label="Fotos recuperadas, desliza para verlas"></div>
+  <div class="mando"><button id="ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M16 3 7 12l9 9"/></svg></button><output id="cual">Prueba 1 de 3</output><button id="sig" aria-label="Foto siguiente"><svg viewBox="0 0 24 24"><path d="m8 3 9 9-9 9"/></svg></button></div>
+  <p class="nota">El resto de la memoria lo tiene el mono. Estamos negociando.</p>
+</section>
+
+<!-- ===== 3. ENTRADA ===== -->
+<style>
+#entrada{padding:64px 16px 30px}
+.ticket{position:relative;color:var(--tinta);background:radial-gradient(circle at 0 var(--c),#0000 15px,#f2d479 16px) left/51% 100% no-repeat,radial-gradient(circle at 100% var(--c),#0000 15px,#f2d479 16px) right/51% 100% no-repeat;--c:calc(100% - 118px);rotate:-1.6deg;filter:drop-shadow(0 14px 14px #000a)}
+.ticket .t1{margin:0;padding:18px 18px 22px;text-align:center}
+.ticket .cen{border:3px solid var(--rojo);padding:16px 12px 18px;outline:1px solid var(--rojo);outline-offset:-8px}
+.ticket h2{font:400 34px/1 Bebas,sans-serif;color:var(--rojo)}
+.ticket .dia{display:flex;justify-content:center;align-items:center;gap:14px;margin:10px 0 8px;text-align:left;font:400 clamp(27px,calc(var(--w)*.083),40px)/1 Bebas,sans-serif}
+.ticket .dia b{font:400 clamp(100px,calc(var(--w)*.31),150px)/.95 Anton,sans-serif;color:var(--rojo)}
+.ticket .lug{font:400 clamp(38px,calc(var(--w)*.115),56px)/1 Anton,sans-serif;text-transform:uppercase}
+.ticket .cen p{font-weight:700;font-size:23px;margin:5px 0 16px}
+.ticket .bot{background:var(--rojo);color:#fff}
+.talon{height:118px;border-top:3px dashed #14100a77;margin:0 20px;display:flex;align-items:center;gap:14px;font-size:19px;line-height:1.18}
+.talon .mano{font-size:25px;line-height:1.05;display:block}
+.barras{flex:0 0 82px;height:72px;background:repeating-linear-gradient(90deg,#14100a 0 3px,#0000 3px 5px,#14100a 5px 6px,#0000 6px 10px,#14100a 10px 14px,#0000 14px 17px)}
+</style>
+<section id="entrada">
+  <div class="ticket">
+    <div class="t1"><div class="cen">
+      <h2>Vale por una entrada</h2>
+      <div class="dia"><b>27</b><span>Domingo<br>Diciembre<br>12 del<br>mediodía</span></div>
+      <div class="lug">La Barra Secreta</div><p>José Carlos Mariátegui</p>
+      <a class="bot" id="mapa" target="_blank" rel="noopener">Ver en el mapa</a>
+    </div></div>
+    <div class="talon"><span class="barras" aria-hidden="true"></span><span><span class="mano" id="aquien">La salida corre por tu cuenta.</span>Si llegas solo, no garantizamos que te vayas solo.</span></div>
+  </div>
+</section>
+
+<!-- ===== 4. CUENTA REGRESIVA ===== -->
+<style>
+#cuenta{padding:44px 14px 40px;text-align:center}
+#cuenta .tit{font-size:39px;margin-bottom:26px}
+#reloj{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+#reloj .carta{position:relative;aspect-ratio:.66;display:grid;place-items:center}
+#reloj .carta:nth-child(odd){rotate:-3deg}#reloj .carta:nth-child(even){rotate:2.5deg;translate:0 7px}
+#reloj b{font:400 calc(var(--w)*.135)/1 Anton,sans-serif}
+#reloj svg{position:absolute;width:19px;height:19px;left:8px;top:8px}#reloj svg+svg{left:auto;top:auto;right:8px;bottom:8px;rotate:180deg}
+#reloj small{position:absolute;left:0;right:0;bottom:13%;font:700 16px/1 Barlow,sans-serif;color:#15110c}
+</style>
+<section id="cuenta">
+  <h2 class="tit som"><span class="gast" id="falta">Lo que le queda de hombre serio</span></h2>
+  <div id="reloj" role="timer" aria-label="Cuenta regresiva"></div>
+  <svg viewBox="0 0 400 96" style="width:100%;margin-top:34px;display:block" role="img" aria-label="El mono paga 3 a 2. El cumpleañero no paga nada."><path id="arco" d="M6 30Q200 88 394 30" fill="none"/><path d="M0 6Q200 64 400 6M0 40Q200 98 400 40" fill="none" stroke="#e9c95a" stroke-width="1.6"/><text font-family="Bebas" font-size="21" fill="#e9c95a" text-anchor="middle"><textPath href="#arco" startOffset="50%">EL MONO PAGA 3 A 2 · EL CUMPLEAÑERO NO PAGA NADA</textPath></text></svg>
+</section>
+
+<!-- ===== 5. CIERRE ===== -->
+<style>
+#cierre{padding:6px 22px 54px;text-align:center;overflow:hidden}
+.torta{width:min(78%,330px);display:block;margin:0 auto 20px;overflow:visible;filter:drop-shadow(0 16px 14px #000a)}
+.llama{transform-origin:150px 62px;animation:ll .9s ease-in-out infinite alternate}
+@keyframes ll{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.9,1.13) rotate(4deg)}}
+#cierre .tit{font-size:43px}
+#cierre p{margin:18px auto 26px;max-width:22em}
+#wsp{font-size:min(27px,calc(var(--w)*.064));white-space:nowrap;padding:10px 18px;gap:10px}#wsp svg{width:30px;flex:none;fill:#14100a}
+</style>
+<section id="cierre">
+  <img class="sola" src="ficha2.png" alt="" style="width:36%;left:-15%;top:70px"><img class="sola" src="ficha1.png" alt="" style="width:34%;right:-13%;top:190px">
+  <svg class="torta" viewBox="0 -48 300 348" aria-hidden="true">
+    <defs><radialGradient id="glo"><stop offset="0" stop-color="#ffd65a" stop-opacity=".75"/><stop offset="1" stop-color="#ffb01f" stop-opacity="0"/></radialGradient><linearGradient id="biz" x1="0" x2="1"><stop offset="0" stop-color="#5e2f14"/><stop offset=".35" stop-color="#8b4a22"/><stop offset="1" stop-color="#3f1e0c"/></linearGradient><linearGradient id="cre" x1="0" x2="1"><stop offset="0" stop-color="#e7dcc0"/><stop offset=".4" stop-color="#fffaf0"/><stop offset="1" stop-color="#cdbf9d"/></linearGradient></defs>
+    <circle cx="150" cy="44" r="90" fill="url(#glo)"/>
+    <ellipse cx="150" cy="268" rx="142" ry="24" fill="#d8d8d4"/><ellipse cx="150" cy="263" rx="134" ry="20" fill="#f7f7f3"/>
+    <path d="M44 172V250a106 21 0 0 0 212 0V172Z" fill="url(#biz)"/><path d="M44 205a106 21 0 0 0 212 0v13a106 21 0 0 1-212 0Z" fill="url(#cre)"/>
+    <path d="M44 172c0 30 14 34 18 18 6 30 22 30 26 12 8 34 28 30 32 8 8 28 26 26 32 2 8 28 28 24 32-4 6 26 24 24 28-4 6 18 20 14 24-6 10 10 20 2 20-26Z" fill="url(#cre)"/>
+    <ellipse cx="150" cy="172" rx="106" ry="22" fill="#fffaf0"/>
+    <g fill="#c4141c"><circle cx="70" cy="170" r="10"/><circle cx="104" cy="183" r="10"/><circle cx="196" cy="183" r="10"/><circle cx="230" cy="170" r="10"/></g>
+    <path d="M134 78h32v100a16 5 0 0 1-32 0Z" fill="#fffaf0"/><path d="M134 100l32-18v18l-32 18ZM134 136l32-18v18l-32 18ZM134 172l32-18v18l-24 13q-8-1-8-6Z" fill="#c4141c"/><path d="M158 78h8v100q-2 4-8 4Z" fill="#0002"/><ellipse cx="150" cy="78" rx="16" ry="5" fill="#ffe9b5"/><path d="M150 78V62" stroke="#222" stroke-width="3"/>
+    <g class="llama"><path d="M150 4C164 26 172 38 168 52a18 18 0 0 1-36 0C130 38 142 28 150 4Z" fill="#ff9d14"/><path d="M150 28c8 12 11 18 9 26a9 9 0 0 1-18 0c-1-8 5-14 9-26Z" fill="#fff3b0"/></g>
+  </svg>
+  <h2 class="tit som"><span class="gast">La torta ya está. ¿Quién se apunta a soplarle la vela?</span></h2>
+  <p>Está parada desde temprano. No prometemos que aguante toda la tarde.</p>
+  <a class="bot" id="wsp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 1.5A10.4 10.4 0 0 0 3 17.200L1.500 22.500 7 21A10.400 10.400 0 1 0 12 1.500ZM8.300 6.500c.4 0 .7 0 .9.6l.9 2.100c.1.300 0 .6-.8 1.500.9 1.800 2.200 3 4.100 3.900.9-1.100 1.100-1.400 1.500-1.200l2.200 1.100c.5.200.4 1.400-.1 2.100-.8 1-2.300 1.300-4.300.5-3.300-1.300-5.900-4.300-6.500-6.500-.4-1.800.8-4.100 2.100-4.100Z"/></svg><span>Yo voy, pero borren las fotos</span></a>
 </section>
 </main>
-<audio id="cancion" src="cancion.mp3" loop preload="auto"></audio>
+
+<!-- ===== PANTALLA COMPLETA ===== -->
+<style>
+#lleno{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#000;color:#fff;overflow:hidden}
+#rollo{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#rollo::-webkit-scrollbar{display:none}
+#rollo figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;height:100%;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:64px 0 18px}
+#rollo img{width:100%;min-height:0;object-fit:contain;flex:0 1 auto}
+#rollo figcaption{font:400 26px/1.12 Mano,cursive;text-align:center;padding:0 22px;color:var(--oro)}
+#cerrar{position:absolute;z-index:2;right:10px;top:10px;min-height:46px;font-size:23px;padding:3px 18px 0;box-shadow:none}
+.lado{position:absolute;z-index:2;top:calc(50% - 28px);width:56px;height:56px;border:0;background:var(--oro);display:none;place-items:center}.lado svg{width:24px;stroke:#14100a;stroke-width:4;fill:none}
+@media (hover:hover) and (min-width:700px){.lado{display:grid}}
+@media (orientation:landscape) and (max-height:500px){#rollo figure{padding:6px 0;gap:4px}#rollo figcaption{font-size:20px}}
+</style>
+<dialog id="lleno" aria-label="Foto a pantalla completa"><button class="bot" id="cerrar">Cerrar</button><button class="lado" id="l1" style="left:16px" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M16 3 7 12l9 9"/></svg></button><button class="lado" id="l2" style="right:16px" aria-label="Foto siguiente"><svg viewBox="0 0 24 24"><path d="m8 3 9 9-9 9"/></svg></button><div id="rollo" tabindex="0"></div></dialog>
+<div id="flash"></div>
+<audio id="cancion" src="cancion.mp3" loop preload="none"></audio>
 
 <script>
 /* ===== EDITA AQUÍ ===== */
 const DATOS = {
-  nombre: '',                              // nombre del festejado, por ejemplo 'Carlos'
   fecha: '2026-12-27T12:00:00-05:00',      // hora de Perú
   mapa: 'https://maps.app.goo.gl/BVTeMuZnaXJtarw16',
-  whatsapp: '',                            // con código de país, por ejemplo '51987654321'
+  whatsapp: '',                            // con código de país, por ejemplo '51987654321'. Vacío: el invitado elige el chat
+  mensaje: 'Yo voy, pero borren las fotos',
 };
+const FOTOS = [
+  {src:'foto1.webp', w:1448, h:1086, giro:'-2deg',  pie:'Una nomás y me voy…', alt:'El cumpleañero con los brazos en alto, celebrando en una mesa de casino'},
+  {src:'foto2.webp', w:1448, h:1086, giro:'1.8deg', pie:'Apenas eran las doce. De qué día, ya no sabemos.', alt:'El cumpleañero sentado adelante con polo gris y collares, junto a un grupo y plumas rosadas'},
+  {src:'foto3.webp', w:1122, h:1402, giro:'-1.5deg',pie:'El único que se acuerda de todo es el mono. Y pide plata por hablar.', alt:'El cumpleañero brindando abrazado con sus amigos y un mono'},
+];
 /* Para personalizar por invitado, agrega ?para=Valeria al final del enlace */
 {
 const $=i=>document.getElementById(i), B=document.body, au=$('cancion');
-const para=(new URLSearchParams(location.search).get('para')||'').trim().slice(0,30);
-if(para){$('para').textContent='Para '+para;$('hola').textContent=para+', estás en la lista'}
-if(DATOS.nombre){$('lema').textContent='¡Cumple '+DATOS.nombre+'!';$('texto').textContent=DATOS.nombre+' ya está listo. Solo faltas tú para brindar, comer rico y bailar.'}
+const para=(new URLSearchParams(location.search).get('para')||'').trim().slice(0,24);
+if(para){$('reverso').textContent=para+', no abrir delante de la familia';$('aquien').textContent='A nombre de '+para+'. La salida corre por tu cuenta.'}
 $('mapa').href=DATOS.mapa;
-if(DATOS.whatsapp){$('wsp').hidden=false;$('wsp').href='https://wa.me/'+DATOS.whatsapp+'?text='+encodeURIComponent('¡Hola! Confirmo mi asistencia al cumpleaños del 27 de diciembre.'+(para?' Soy '+para+'.':''))}
+$('wsp').href='https://wa.me/'+DATOS.whatsapp+'?text='+encodeURIComponent(DATOS.mensaje);
 
-const pinta=()=>{B.classList.toggle('suena',!au.paused);$('mtxt').textContent=au.paused?'Poner música':'Pausar música'};
-au.onplay=au.onpause=pinta;
+/* fotos */
+$('pista').innerHTML=FOTOS.map((f,i)=>`<figure class="prueba${f.h>f.w?' alta':''}" style="--g:${f.giro}"><div class="pola"><span class="cinta"></span><button data-i="${i}" aria-label="Ver la foto ${i+1} a pantalla completa"><img src="${f.src}" width="${f.w}" height="${f.h}" alt="${f.alt}" loading="lazy" decoding="async"><span class="lupa"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg></span></button><figcaption>${f.pie}</figcaption></div></figure>`).join('');
+$('rollo').innerHTML=FOTOS.map(f=>`<figure><img src="${f.src}" width="${f.w}" height="${f.h}" alt="${f.alt}" loading="lazy"><figcaption>${f.pie}</figcaption></figure>`).join('');
+const paso=()=>$('pista').children[1].offsetLeft-$('pista').children[0].offsetLeft;
+const suave=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+let n=0;
+const marca=()=>{n=Math.max(0,Math.min(2,Math.round($('pista').scrollLeft/paso())));$('cual').textContent=`Prueba ${n+1} de 3`;$('ant').disabled=!n;$('sig').disabled=n==2};
+const ir=(i,b=suave)=>$('pista').scrollTo({left:i*paso(),behavior:b});
+$('pista').addEventListener('scroll',marca,{passive:true});
+$('ant').onclick=()=>ir(n-1);$('sig').onclick=()=>ir(n+1);
+$('pista').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();ir(n+d)}};
+
+/* pantalla completa */
+const R=$('rollo'), cual=()=>Math.round(R.scrollLeft/R.clientWidth), mueve=d=>R.scrollTo({left:(cual()+d)*R.clientWidth,behavior:suave});
+$('pista').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('lleno').showModal();B.style.overflow='hidden';R.scrollTo({left:b.dataset.i*R.clientWidth,behavior:'instant'});R.focus()};
+$('cerrar').onclick=()=>$('lleno').close();
+let ult=0;R.addEventListener('scroll',()=>{if(R.clientWidth)ult=cual()},{passive:true});
+$('lleno').addEventListener('close',()=>{B.style.overflow='';ir(ult,'instant')});
+$('l1').onclick=()=>mueve(-1);$('l2').onclick=()=>mueve(1);
+R.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();mueve(d)}};
+
+/* música */
 const suena=()=>au.play().catch(()=>{});
+au.onplay=au.onpause=()=>{B.classList.toggle('suena',!au.paused);$('musica').setAttribute('aria-label',au.paused?'Poner música':'Pausar música')};
 $('musica').onclick=()=>au.paused?suena():au.pause();
 let seguia=false;
 document.addEventListener('visibilitychange',()=>{if(document.hidden){seguia=!au.paused;au.pause()}else if(seguia)suena()});
 
-$('sobre').onclick=()=>{
-  if(!B.classList.contains('cerrado'))return;
-  suena();$('sobre').classList.add('abierto');scrollTo(0,0);B.classList.remove('cerrado');
-  setTimeout(()=>B.classList.add('listo'),3600);
-  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  setTimeout(()=>{for(let i=0;i<26;i++){const e=new Image();e.src=['estrella1.png','estrella2.png','estrella-azul.png'][i%3];e.alt='';e.className='conf';
-    e.style.cssText=`width:${16+Math.random()*30}px;left:${Math.random()*96}vw;animation-duration:${2.6+Math.random()*2.6}s;animation-delay:${Math.random()*1.2}s;animation-fill-mode:both`;
-    e.onanimationend=()=>e.remove();B.append(e)}},1700);
+/* abrir las pruebas */
+let abierto=false;
+$('ver').onclick=()=>{
+  if(!abierto){abierto=true;suena();$('pruebas').hidden=false;marca();B.classList.add('foto');setTimeout(()=>B.classList.remove('foto'),2800);$('pruebas').scrollIntoView({behavior:'instant'})}
+  else $('pruebas').scrollIntoView();
+  $('pruebas').focus({preventScroll:true});
 };
-$('foto').onclick=()=>$('foto').classList.toggle('sin');
+const barra=new IntersectionObserver(e=>B.classList.toggle('baja',!e[0].isIntersecting),{rootMargin:'-70px 0px 0px'});
+barra.observe($('afiche'));
 
-const meta=new Date(DATOS.fecha).getTime(), dos=n=>String(n).padStart(2,'0');
+/* cuenta regresiva */
+$('reloj').innerHTML=[['d','días','pica'],['h','horas','cora'],['m','min','treb'],['s','seg','diam']].map(([i,t,p],k)=>`<div class="carta${k%2?' r':''}"><svg><use href="#${p}"/></svg><svg><use href="#${p}"/></svg><b id="${i}">00</b><small>${t}</small></div>`).join('');
+const meta=new Date(DATOS.fecha).getTime(), dos=x=>String(x).padStart(2,'0');
 const tic=()=>{
-  const t=Math.max(0,Math.floor((meta-Date.now())/1000));
+  const t=Math.max(0,Math.ceil((meta-Date.now())/1000));
   $('d').textContent=dos(Math.floor(t/86400));$('h').textContent=dos(Math.floor(t/3600)%24);
   $('m').textContent=dos(Math.floor(t/60)%60);$('s').textContent=dos(t%60);
-  if(!t){$('falta').textContent='¡La fiesta ya empezó!';clearInterval(reloj)}
+  if(!t){$('falta').textContent='Ya empezó. Se acabó el hombre serio';clearInterval(reloj)}
 };
 const reloj=setInterval(tic,1000);tic();
 }
